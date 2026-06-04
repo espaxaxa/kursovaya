@@ -1,0 +1,1594 @@
+{
+  "models": {
+    "linear_regression": {
+      "mae": 0.3714,
+      "rmse": 0.4868,
+      "r2": 0.3647
+    },
+    "random_forest": {
+      "mae": 0.03,
+      "rmse": 0.1037,
+      "r2": 0.9712
+    },
+    "best_model": "Random Forest"
+  },
+  "cities": {
+    "Москва": {
+      "hotels": [
+        {
+          "name": "The Ritz-Carlton Moscow",
+          "price": 55000,
+          "rating": 9.5,
+          "stars": 5,
+          "trip_type": "люкс"
+        },
+        {
+          "name": "Лотте Отель Москва",
+          "price": 50000,
+          "rating": 9.5,
+          "stars": 5,
+          "trip_type": "люкс"
+        },
+        {
+          "name": "Radisson Collection",
+          "price": 19800,
+          "rating": 9.5,
+          "stars": 5,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "Four Seasons Hotel Moscow",
+          "price": 64000,
+          "rating": 9.4,
+          "stars": 5,
+          "trip_type": "люкс"
+        },
+        {
+          "name": "Арарат Парк Хаятт",
+          "price": 38250,
+          "rating": 9.3,
+          "stars": 5,
+          "trip_type": "люкс"
+        },
+        {
+          "name": "Метрополь Отель",
+          "price": 36000,
+          "rating": 9.2,
+          "stars": 5,
+          "trip_type": "экскурсионный"
+        },
+        {
+          "name": "St. Regis Nikolskaya",
+          "price": 29700,
+          "rating": 9.2,
+          "stars": 5,
+          "trip_type": "люкс"
+        },
+        {
+          "name": "Ренессанс Москва Монарх",
+          "price": 22000,
+          "rating": 9.1,
+          "stars": 5,
+          "trip_type": "бизнес"
+        }
+      ],
+      "excursions": [
+        {
+          "name": "Обзорная экскурсия по Москва",
+          "price": 1200
+        },
+        {
+          "name": "Исторический центр Москва",
+          "price": 800
+        },
+        {
+          "name": "Вечерняя прогулка по Москва",
+          "price": 600
+        }
+      ],
+      "transport": {
+        "Метро": 50,
+        "Автобус": 40,
+        "Такси": 35
+      },
+      "coords": [
+        55.75,
+        37.62
+      ]
+    },
+    "Екатеринбург": {
+      "hotels": [
+        {
+          "name": "Hyatt Regency Ekaterinburg",
+          "price": 12000,
+          "rating": 9.0,
+          "stars": 5,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "Radisson Blu Hotel",
+          "price": 9500,
+          "rating": 8.8,
+          "stars": 5,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "Novotel Ekaterinburg Centre",
+          "price": 7200,
+          "rating": 8.5,
+          "stars": 4,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "AZIMUT Отель Екатеринбург",
+          "price": 4500,
+          "rating": 8.2,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Центральная",
+          "price": 4200,
+          "rating": 7.6,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Екатеринбург",
+          "price": 3800,
+          "rating": 7.5,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Урал",
+          "price": 3500,
+          "rating": 7.2,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Свердловск",
+          "price": 3200,
+          "rating": 6.9,
+          "stars": 3,
+          "trip_type": "бюджет"
+        }
+      ],
+      "excursions": [
+        {
+          "name": "Обзорная экскурсия по Екатеринбург",
+          "price": 1200
+        },
+        {
+          "name": "Исторический центр Екатеринбург",
+          "price": 800
+        },
+        {
+          "name": "Вечерняя прогулка по Екатеринбург",
+          "price": 600
+        }
+      ],
+      "transport": {
+        "Метро": 50,
+        "Автобус": 40,
+        "Такси": 35
+      },
+      "coords": [
+        56.83,
+        60.6
+      ]
+    },
+    "Краснодар": {
+      "hotels": [
+        {
+          "name": "Hilton Garden Inn Krasnodar",
+          "price": 6800,
+          "rating": 8.7,
+          "stars": 4,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "Marins Park Hotel",
+          "price": 5200,
+          "rating": 8.2,
+          "stars": 4,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "AZIMUT Отель Краснодар",
+          "price": 4200,
+          "rating": 8.0,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Центральная",
+          "price": 3800,
+          "rating": 7.5,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Краснодар",
+          "price": 3500,
+          "rating": 7.4,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Кубань",
+          "price": 3200,
+          "rating": 7.2,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Солнечная",
+          "price": 3000,
+          "rating": 7.0,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Южная",
+          "price": 2800,
+          "rating": 6.8,
+          "stars": 3,
+          "trip_type": "бюджет"
+        }
+      ],
+      "excursions": [
+        {
+          "name": "Обзорная экскурсия по Краснодар",
+          "price": 1200
+        },
+        {
+          "name": "Исторический центр Краснодар",
+          "price": 800
+        },
+        {
+          "name": "Вечерняя прогулка по Краснодар",
+          "price": 600
+        }
+      ],
+      "transport": {
+        "Метро": 50,
+        "Автобус": 40,
+        "Такси": 35
+      },
+      "coords": [
+        45.03,
+        38.97
+      ]
+    },
+    "Сочи": {
+      "hotels": [
+        {
+          "name": "Rixos Красная Поляна",
+          "price": 18500,
+          "rating": 9.4,
+          "stars": 5,
+          "trip_type": "горный"
+        },
+        {
+          "name": "Radisson Rosa Khutor",
+          "price": 19000,
+          "rating": 9.3,
+          "stars": 5,
+          "trip_type": "горный"
+        },
+        {
+          "name": "Hyatt Regency Sochi",
+          "price": 16500,
+          "rating": 9.1,
+          "stars": 5,
+          "trip_type": "пляжный"
+        },
+        {
+          "name": "Grand Hotel Polyana",
+          "price": 17500,
+          "rating": 9.0,
+          "stars": 5,
+          "trip_type": "горный"
+        },
+        {
+          "name": "Radisson Blu Resort",
+          "price": 14200,
+          "rating": 8.9,
+          "stars": 5,
+          "trip_type": "пляжный"
+        },
+        {
+          "name": "Swissotel Resort Kamelia",
+          "price": 12800,
+          "rating": 8.8,
+          "stars": 5,
+          "trip_type": "пляжный"
+        },
+        {
+          "name": "AZIMUT Парк Отель Виноградная",
+          "price": 7800,
+          "rating": 8.7,
+          "stars": 4,
+          "trip_type": "пляжный"
+        },
+        {
+          "name": "Mercure Sochi Centre",
+          "price": 8500,
+          "rating": 8.5,
+          "stars": 4,
+          "trip_type": "пляжный"
+        }
+      ],
+      "excursions": [
+        {
+          "name": "Обзорная экскурсия по Сочи",
+          "price": 1200
+        },
+        {
+          "name": "Исторический центр Сочи",
+          "price": 800
+        },
+        {
+          "name": "Вечерняя прогулка по Сочи",
+          "price": 600
+        }
+      ],
+      "transport": {
+        "Метро": 50,
+        "Автобус": 40,
+        "Такси": 35
+      },
+      "coords": [
+        43.6,
+        39.73
+      ]
+    },
+    "Новосибирск": {
+      "hotels": [
+        {
+          "name": "Domina Hotel Novosibirsk",
+          "price": 12000,
+          "rating": 9.1,
+          "stars": 5,
+          "trip_type": "люкс"
+        },
+        {
+          "name": "DoubleTree by Hilton",
+          "price": 7800,
+          "rating": 8.9,
+          "stars": 4,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "River Park Hotel",
+          "price": 6800,
+          "rating": 8.7,
+          "stars": 4,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "Sky Plaza Hotel",
+          "price": 6200,
+          "rating": 8.3,
+          "stars": 4,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "AZIMUT Отель Новосибирск",
+          "price": 4500,
+          "rating": 8.2,
+          "stars": 3,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "Zimaleto Hotel",
+          "price": 5500,
+          "rating": 8.1,
+          "stars": 4,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "Marins Park Hotel",
+          "price": 5200,
+          "rating": 8.0,
+          "stars": 4,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "Novaya Inn",
+          "price": 3200,
+          "rating": 7.9,
+          "stars": 3,
+          "trip_type": "бюджет"
+        }
+      ],
+      "excursions": [
+        {
+          "name": "Обзорная экскурсия по Новосибирск",
+          "price": 1200
+        },
+        {
+          "name": "Исторический центр Новосибирск",
+          "price": 800
+        },
+        {
+          "name": "Вечерняя прогулка по Новосибирск",
+          "price": 600
+        }
+      ],
+      "transport": {
+        "Метро": 50,
+        "Автобус": 40,
+        "Такси": 35
+      },
+      "coords": [
+        55.03,
+        82.92
+      ]
+    },
+    "Казань": {
+      "hotels": [
+        {
+          "name": "Kazan Palace by Tasigo",
+          "price": 11000,
+          "rating": 9.2,
+          "stars": 5,
+          "trip_type": "люкс"
+        },
+        {
+          "name": "Ramada Kazan City Centre",
+          "price": 6500,
+          "rating": 8.8,
+          "stars": 4,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "Отель Шаляпин",
+          "price": 5400,
+          "rating": 8.6,
+          "stars": 4,
+          "trip_type": "экскурсионный"
+        },
+        {
+          "name": "Мираж Отель",
+          "price": 5800,
+          "rating": 8.5,
+          "stars": 4,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "AZIMUT Отель Бауман",
+          "price": 4200,
+          "rating": 8.4,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гранд Отель Казань",
+          "price": 6000,
+          "rating": 8.3,
+          "stars": 4,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "Новотель Казань",
+          "price": 5100,
+          "rating": 8.2,
+          "stars": 4,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "Сулейман Палас",
+          "price": 5200,
+          "rating": 8.1,
+          "stars": 4,
+          "trip_type": "бизнес"
+        }
+      ],
+      "excursions": [
+        {
+          "name": "Обзорная экскурсия по Казань",
+          "price": 1200
+        },
+        {
+          "name": "Исторический центр Казань",
+          "price": 800
+        },
+        {
+          "name": "Вечерняя прогулка по Казань",
+          "price": 600
+        }
+      ],
+      "transport": {
+        "Метро": 50,
+        "Автобус": 40,
+        "Такси": 35
+      },
+      "coords": [
+        55.79,
+        49.12
+      ]
+    },
+    "Владивосток": {
+      "hotels": [
+        {
+          "name": "Hyatt Regency Vladivostok",
+          "price": 15000,
+          "rating": 9.1,
+          "stars": 5,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "AZIMUT Отель Владивосток",
+          "price": 7800,
+          "rating": 8.5,
+          "stars": 4,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "Отель Владивосток",
+          "price": 4500,
+          "rating": 7.8,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Владивосток",
+          "price": 4200,
+          "rating": 7.6,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Амурская",
+          "price": 3800,
+          "rating": 7.4,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Морская",
+          "price": 3500,
+          "rating": 7.2,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Вокзальная",
+          "price": 3200,
+          "rating": 7.0,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Золотая",
+          "price": 3000,
+          "rating": 6.8,
+          "stars": 3,
+          "trip_type": "бюджет"
+        }
+      ],
+      "excursions": [
+        {
+          "name": "Обзорная экскурсия по Владивосток",
+          "price": 1200
+        },
+        {
+          "name": "Исторический центр Владивосток",
+          "price": 800
+        },
+        {
+          "name": "Вечерняя прогулка по Владивосток",
+          "price": 600
+        }
+      ],
+      "transport": {
+        "Метро": 50,
+        "Автобус": 40,
+        "Такси": 35
+      },
+      "coords": [
+        55.75,
+        37.62
+      ]
+    },
+    "Калининград": {
+      "hotels": [
+        {
+          "name": "Radisson Blu Kaliningrad",
+          "price": 9800,
+          "rating": 8.9,
+          "stars": 5,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "AZIMUT Отель Калининград",
+          "price": 4200,
+          "rating": 8.1,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Калининград",
+          "price": 3800,
+          "rating": 7.8,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Балтийская",
+          "price": 3500,
+          "rating": 7.5,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Центральная",
+          "price": 3200,
+          "rating": 7.3,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Канта",
+          "price": 3000,
+          "rating": 7.0,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Московская",
+          "price": 2800,
+          "rating": 6.8,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Янтарная",
+          "price": 2600,
+          "rating": 6.5,
+          "stars": 3,
+          "trip_type": "бюджет"
+        }
+      ],
+      "excursions": [
+        {
+          "name": "Обзорная экскурсия по Калининград",
+          "price": 1200
+        },
+        {
+          "name": "Исторический центр Калининград",
+          "price": 800
+        },
+        {
+          "name": "Вечерняя прогулка по Калининград",
+          "price": 600
+        }
+      ],
+      "transport": {
+        "Метро": 50,
+        "Автобус": 40,
+        "Такси": 35
+      },
+      "coords": [
+        55.75,
+        37.62
+      ]
+    },
+    "Нижний Новгород": {
+      "hotels": [
+        {
+          "name": "Marins Park Hotel",
+          "price": 5800,
+          "rating": 8.4,
+          "stars": 4,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "AZIMUT Отель Нижний Новгород",
+          "price": 4500,
+          "rating": 8.3,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Нижний Новгород",
+          "price": 3800,
+          "rating": 7.5,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Волжская",
+          "price": 3500,
+          "rating": 7.3,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Окская",
+          "price": 3200,
+          "rating": 7.0,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Сормовская",
+          "price": 3000,
+          "rating": 6.8,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Автозаводская",
+          "price": 2800,
+          "rating": 6.5,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Московская",
+          "price": 2600,
+          "rating": 6.3,
+          "stars": 3,
+          "trip_type": "бюджет"
+        }
+      ],
+      "excursions": [
+        {
+          "name": "Обзорная экскурсия по Нижний Новгород",
+          "price": 1200
+        },
+        {
+          "name": "Исторический центр Нижний Новгород",
+          "price": 800
+        },
+        {
+          "name": "Вечерняя прогулка по Нижний Новгород",
+          "price": 600
+        }
+      ],
+      "transport": {
+        "Метро": 50,
+        "Автобус": 40,
+        "Такси": 35
+      },
+      "coords": [
+        56.33,
+        44.0
+      ]
+    },
+    "Ростов-на-Дону": {
+      "hotels": [
+        {
+          "name": "Radisson Blu Hotel",
+          "price": 8500,
+          "rating": 8.7,
+          "stars": 5,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "AZIMUT Отель Ростов",
+          "price": 4200,
+          "rating": 8.0,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Дон",
+          "price": 3800,
+          "rating": 7.5,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Ростов",
+          "price": 3500,
+          "rating": 7.4,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Южная",
+          "price": 3200,
+          "rating": 7.2,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Вокзальная",
+          "price": 3000,
+          "rating": 7.0,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Северная",
+          "price": 2800,
+          "rating": 6.8,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Западная",
+          "price": 2600,
+          "rating": 6.5,
+          "stars": 3,
+          "trip_type": "бюджет"
+        }
+      ],
+      "excursions": [
+        {
+          "name": "Обзорная экскурсия по Ростов-на-Дону",
+          "price": 1200
+        },
+        {
+          "name": "Исторический центр Ростов-на-Дону",
+          "price": 800
+        },
+        {
+          "name": "Вечерняя прогулка по Ростов-на-Дону",
+          "price": 600
+        }
+      ],
+      "transport": {
+        "Метро": 50,
+        "Автобус": 40,
+        "Такси": 35
+      },
+      "coords": [
+        47.23,
+        39.7
+      ]
+    },
+    "Самара": {
+      "hotels": [
+        {
+          "name": "AZIMUT Отель Самара",
+          "price": 5200,
+          "rating": 8.2,
+          "stars": 4,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "Гостиница Самара",
+          "price": 3800,
+          "rating": 7.5,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Волга",
+          "price": 3500,
+          "rating": 7.3,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Центральная",
+          "price": 3200,
+          "rating": 7.0,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Октябрьская",
+          "price": 3000,
+          "rating": 6.8,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Вокзальная",
+          "price": 2800,
+          "rating": 6.5,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Парковая",
+          "price": 2600,
+          "rating": 6.3,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Речная",
+          "price": 2500,
+          "rating": 6.2,
+          "stars": 3,
+          "trip_type": "бюджет"
+        }
+      ],
+      "excursions": [
+        {
+          "name": "Обзорная экскурсия по Самара",
+          "price": 1200
+        },
+        {
+          "name": "Исторический центр Самара",
+          "price": 800
+        },
+        {
+          "name": "Вечерняя прогулка по Самара",
+          "price": 600
+        }
+      ],
+      "transport": {
+        "Метро": 50,
+        "Автобус": 40,
+        "Такси": 35
+      },
+      "coords": [
+        53.2,
+        50.15
+      ]
+    },
+    "Уфа": {
+      "hotels": [
+        {
+          "name": "Sheraton Ufa",
+          "price": 8500,
+          "rating": 8.9,
+          "stars": 5,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "President Hotel Ufa",
+          "price": 6200,
+          "rating": 8.4,
+          "stars": 4,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "Гостиница Южная",
+          "price": 3400,
+          "rating": 7.2,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Восточная",
+          "price": 3100,
+          "rating": 7.1,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Западная",
+          "price": 2900,
+          "rating": 6.9,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Северная",
+          "price": 2700,
+          "rating": 6.7,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Привокзальная",
+          "price": 2400,
+          "rating": 6.4,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Дёма",
+          "price": 2200,
+          "rating": 6.2,
+          "stars": 3,
+          "trip_type": "бюджет"
+        }
+      ],
+      "excursions": [
+        {
+          "name": "Обзорная экскурсия по Уфа",
+          "price": 1200
+        },
+        {
+          "name": "Исторический центр Уфа",
+          "price": 800
+        },
+        {
+          "name": "Вечерняя прогулка по Уфа",
+          "price": 600
+        }
+      ],
+      "transport": {
+        "Метро": 50,
+        "Автобус": 40,
+        "Такси": 35
+      },
+      "coords": [
+        54.73,
+        55.97
+      ]
+    },
+    "Челябинск": {
+      "hotels": [
+        {
+          "name": "Park City Hotel",
+          "price": 6500,
+          "rating": 8.3,
+          "stars": 4,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "Гостиница Малахит",
+          "price": 4200,
+          "rating": 7.8,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Урал",
+          "price": 3900,
+          "rating": 7.6,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Металлург",
+          "price": 3600,
+          "rating": 7.4,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Трактор",
+          "price": 3400,
+          "rating": 7.2,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница ЧТЗ",
+          "price": 3200,
+          "rating": 7.0,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Ленинская",
+          "price": 3000,
+          "rating": 6.8,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Советская",
+          "price": 2800,
+          "rating": 6.6,
+          "stars": 3,
+          "trip_type": "бюджет"
+        }
+      ],
+      "excursions": [
+        {
+          "name": "Обзорная экскурсия по Челябинск",
+          "price": 1200
+        },
+        {
+          "name": "Исторический центр Челябинск",
+          "price": 800
+        },
+        {
+          "name": "Вечерняя прогулка по Челябинск",
+          "price": 600
+        }
+      ],
+      "transport": {
+        "Метро": 50,
+        "Автобус": 40,
+        "Такси": 35
+      },
+      "coords": [
+        55.15,
+        61.43
+      ]
+    },
+    "Воронеж": {
+      "hotels": [
+        {
+          "name": "Hampton by Hilton Voronezh",
+          "price": 5800,
+          "rating": 8.5,
+          "stars": 4,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "Гостиница Брно",
+          "price": 4200,
+          "rating": 7.8,
+          "stars": 3,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "Гостиница Дон",
+          "price": 3900,
+          "rating": 7.6,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Северная",
+          "price": 3600,
+          "rating": 7.4,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Южная",
+          "price": 3400,
+          "rating": 7.2,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Восточная",
+          "price": 3200,
+          "rating": 7.0,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Западная",
+          "price": 3000,
+          "rating": 6.8,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Ленинская",
+          "price": 2800,
+          "rating": 6.6,
+          "stars": 3,
+          "trip_type": "бюджет"
+        }
+      ],
+      "excursions": [
+        {
+          "name": "Обзорная экскурсия по Воронеж",
+          "price": 1200
+        },
+        {
+          "name": "Исторический центр Воронеж",
+          "price": 800
+        },
+        {
+          "name": "Вечерняя прогулка по Воронеж",
+          "price": 600
+        }
+      ],
+      "transport": {
+        "Метро": 50,
+        "Автобус": 40,
+        "Такси": 35
+      },
+      "coords": [
+        51.67,
+        39.18
+      ]
+    },
+    "Пермь": {
+      "hotels": [
+        {
+          "name": "Hilton Garden Inn Perm",
+          "price": 6500,
+          "rating": 8.7,
+          "stars": 4,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "Гостиница Прикамье",
+          "price": 4500,
+          "rating": 8.1,
+          "stars": 3,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "Гостиница Звездная",
+          "price": 4000,
+          "rating": 7.8,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Южная",
+          "price": 3700,
+          "rating": 7.5,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Северная",
+          "price": 3400,
+          "rating": 7.3,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Восточная",
+          "price": 3100,
+          "rating": 7.1,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Западная",
+          "price": 2900,
+          "rating": 6.9,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Ленинская",
+          "price": 2700,
+          "rating": 6.7,
+          "stars": 3,
+          "trip_type": "бюджет"
+        }
+      ],
+      "excursions": [
+        {
+          "name": "Обзорная экскурсия по Пермь",
+          "price": 1200
+        },
+        {
+          "name": "Исторический центр Пермь",
+          "price": 800
+        },
+        {
+          "name": "Вечерняя прогулка по Пермь",
+          "price": 600
+        }
+      ],
+      "transport": {
+        "Метро": 50,
+        "Автобус": 40,
+        "Такси": 35
+      },
+      "coords": [
+        58.01,
+        56.25
+      ]
+    },
+    "Волгоград": {
+      "hotels": [
+        {
+          "name": "Хилтон Гарден Инн Волгоград",
+          "price": 5800,
+          "rating": 8.4,
+          "stars": 4,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "Гостиница Сталинград",
+          "price": 4200,
+          "rating": 7.8,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Южная",
+          "price": 3900,
+          "rating": 7.6,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Северная",
+          "price": 3600,
+          "rating": 7.4,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Восточная",
+          "price": 3400,
+          "rating": 7.2,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Западная",
+          "price": 3200,
+          "rating": 7.0,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Ленинская",
+          "price": 3000,
+          "rating": 6.8,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Советская",
+          "price": 2800,
+          "rating": 6.6,
+          "stars": 3,
+          "trip_type": "бюджет"
+        }
+      ],
+      "excursions": [
+        {
+          "name": "Обзорная экскурсия по Волгоград",
+          "price": 1200
+        },
+        {
+          "name": "Исторический центр Волгоград",
+          "price": 800
+        },
+        {
+          "name": "Вечерняя прогулка по Волгоград",
+          "price": 600
+        }
+      ],
+      "transport": {
+        "Метро": 50,
+        "Автобус": 40,
+        "Такси": 35
+      },
+      "coords": [
+        48.71,
+        44.51
+      ]
+    },
+    "Тюмень": {
+      "hotels": [
+        {
+          "name": "DoubleTree by Hilton Tyumen",
+          "price": 6800,
+          "rating": 8.8,
+          "stars": 4,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "Гостиница Сибирь",
+          "price": 4500,
+          "rating": 8.0,
+          "stars": 3,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "Гостиница Южная",
+          "price": 4200,
+          "rating": 7.8,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Северная",
+          "price": 3900,
+          "rating": 7.6,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Восточная",
+          "price": 3600,
+          "rating": 7.4,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Западная",
+          "price": 3400,
+          "rating": 7.2,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Ленинская",
+          "price": 3200,
+          "rating": 7.0,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Советская",
+          "price": 3000,
+          "rating": 6.8,
+          "stars": 3,
+          "trip_type": "бюджет"
+        }
+      ],
+      "excursions": [
+        {
+          "name": "Обзорная экскурсия по Тюмень",
+          "price": 1200
+        },
+        {
+          "name": "Исторический центр Тюмень",
+          "price": 800
+        },
+        {
+          "name": "Вечерняя прогулка по Тюмень",
+          "price": 600
+        }
+      ],
+      "transport": {
+        "Метро": 50,
+        "Автобус": 40,
+        "Такси": 35
+      },
+      "coords": [
+        57.15,
+        65.53
+      ]
+    },
+    "Саратов": {
+      "hotels": [
+        {
+          "name": "Хилтон Гарден Инн Саратов",
+          "price": 5800,
+          "rating": 8.6,
+          "stars": 4,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "Гостиница Южная",
+          "price": 4200,
+          "rating": 7.8,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Северная",
+          "price": 3900,
+          "rating": 7.6,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Восточная",
+          "price": 3600,
+          "rating": 7.4,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Западная",
+          "price": 3400,
+          "rating": 7.2,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Ленинская",
+          "price": 3200,
+          "rating": 7.0,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Советская",
+          "price": 3000,
+          "rating": 6.8,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Кирова",
+          "price": 2800,
+          "rating": 6.6,
+          "stars": 3,
+          "trip_type": "бюджет"
+        }
+      ],
+      "excursions": [
+        {
+          "name": "Обзорная экскурсия по Саратов",
+          "price": 1200
+        },
+        {
+          "name": "Исторический центр Саратов",
+          "price": 800
+        },
+        {
+          "name": "Вечерняя прогулка по Саратов",
+          "price": 600
+        }
+      ],
+      "transport": {
+        "Метро": 50,
+        "Автобус": 40,
+        "Такси": 35
+      },
+      "coords": [
+        51.53,
+        46.03
+      ]
+    },
+    "Тольятти": {
+      "hotels": [
+        {
+          "name": "Гостиница ЛАДА",
+          "price": 5500,
+          "rating": 8.2,
+          "stars": 4,
+          "trip_type": "бизнес"
+        },
+        {
+          "name": "Гостиница Южная",
+          "price": 4200,
+          "rating": 7.8,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Северная",
+          "price": 3900,
+          "rating": 7.6,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Восточная",
+          "price": 3600,
+          "rating": 7.4,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Западная",
+          "price": 3400,
+          "rating": 7.2,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Ленинская",
+          "price": 3200,
+          "rating": 7.0,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Советская",
+          "price": 3000,
+          "rating": 6.8,
+          "stars": 3,
+          "trip_type": "бюджет"
+        },
+        {
+          "name": "Гостиница Кирова",
+          "price": 2800,
+          "rating": 6.6,
+          "stars": 3,
+          "trip_type": "бюджет"
+        }
+      ],
+      "excursions": [
+        {
+          "name": "Обзорная экскурсия по Тольятти",
+          "price": 1200
+        },
+        {
+          "name": "Исторический центр Тольятти",
+          "price": 800
+        },
+        {
+          "name": "Вечерняя прогулка по Тольятти",
+          "price": 600
+        }
+      ],
+      "transport": {
+        "Метро": 50,
+        "Автобус": 40,
+        "Такси": 35
+      },
+      "coords": [
+        53.51,
+        49.41
+      ]
+    }
+  }
+}
